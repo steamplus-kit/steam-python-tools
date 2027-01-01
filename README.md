@@ -1,5 +1,7 @@
 # steam-python-tools
 
+> **生态整合说明（2027-01）**：本仓库的 Python 数据访问与核心分析能力已作为 Python 实现迁入统一数据层 SDK **[`steamplus-kit/steam-sdk`（`python/` 目录，`steam_sdk`）](https://github.com/steamplus-kit/steam-sdk/tree/main/python)**（纯标准库零依赖，含价格分析、SteamDB HTML 解析、游戏库统计及 12 个统一数据 API，MIT 许可证归属保留）。新项目建议优先使用 `steam-sdk` 统一接口；本仓库继续保留原有 CLI 工具（ITAD 深度分析、云存档清理、封面下载、下架/禁售查询等）的独立用法。
+
 一组面向日常 Steam 使用的 Python 命令行工具，整理并独立重构自 SteamPlus 工具链中的 Python 脚本合集。仓库不包含任何硬编码 API Key 或个人库数据。
 
 ## 工具一览
