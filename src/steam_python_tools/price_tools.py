@@ -11,6 +11,8 @@ from pathlib import Path
 from typing import Any
 import requests
 
+from . import __version__
+
 BASE_URL = "https://api.isthereanydeal.com"
 SHOP_STEAM = 61
 ENV_API_KEY = "ITAD_API_KEY"
@@ -30,7 +32,7 @@ class ItadClient:
         self.timeout = timeout
         self.shop = shop
         self.session = requests.Session()
-        self.session.headers.update({"User-Agent": "steam-python-tools/0.1", "Accept": "application/json"})
+        self.session.headers.update({"User-Agent": f"steam-python-tools/{__version__}", "Accept": "application/json"})
 
     def close(self) -> None:
         self.session.close()

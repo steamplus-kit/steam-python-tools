@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "steam-python-tools"
-version = "0.1.0"
-description = "Practical Python CLI tools for Steam: price analysis, SteamDB HTML export, cloud collection sync and missing covers."
+version = "0.2.0"
+description = "Practical Python CLI tools for Steam: price analysis, store/search scraping, tracker datasets, library stats, cloud sync and covers."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -13,6 +13,7 @@ authors = [{ name = "SteamPlus Kit" }]
 dependencies = [
     "requests>=2.31",
     "aiohttp>=3.9",
+    "beautifulsoup4>=4.12",
 ]
 
 [project.optional-dependencies]
